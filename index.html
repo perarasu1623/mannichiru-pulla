@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>I'm Really Sorry ❤️</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        #ffd6e7,
+        #fff0f5,
+        #ffc1d9
+    );
+
+    color: #d81b60;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   OPENING SCREEN
+========================= */
+
+#opening {
+
+    position: fixed;
+    inset: 0;
+
+    background:
+    linear-gradient(
+        135deg,
+        #ffb6d5,
+        #ffe6f0
+    );
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    z-index: 9999;
+
+    transition:
+    opacity 1s ease;
+}
+
+
+.opening-box {
+
+    background:
+    rgba(255,255,255,0.94);
+
+    padding: 40px 25px;
+
+    border-radius: 30px;
+
+    width: 90%;
+    max-width: 450px;
+
+    box-shadow:
+    0 10px 40px
+    rgba(220,20,100,0.25);
+
+    animation:
+    boxAppear 1.2s ease;
+}
+
+
+@keyframes boxAppear {
+
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+.opening-heart {
+
+    font-size: 70px;
+
+    animation:
+    heartbeat 1.2s infinite;
+}
+
+
+.opening-box h1 {
+
+    color: #e91e63;
+
+    font-size: 34px;
+
+    margin: 15px 0;
+}
+
+
+.opening-box p {
+
+    font-size: 19px;
+
+    color: #8d405c;
+
+    line-height: 1.6;
+}
+
+
+.open-btn {
+
+    border: none;
+
+    padding: 15px 35px;
+
+    border-radius: 30px;
+
+    background: #e91e63;
+
+    color: white;
+
+    font-size: 19px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+    0 5px 20px
+    rgba(233,30,99,0.35);
+
+    transition: 0.3s;
+}
+
+
+.open-btn:hover {
+
+    transform: scale(1.08);
+}
+
+
+/* =========================
+   MAIN PAGE
+========================= */
+
+.container {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 30px 15px;
+
+    text-align: center;
+}
+
+
+.heart {
+
+    font-size: 50px;
+
+    animation:
+    heartbeat 1.2s infinite;
+}
+
+
+h1 {
+
+    font-size: 55px;
+
+    margin: 10px 0 5px;
+
+    color: #e91e63;
+
+    text-shadow:
+    2px 3px 8px #ff9fbe;
+}
+
+
+.subtitle {
+
+    font-size: 22px;
+
+    color: #9c3156;
+
+    margin-bottom: 25px;
+}
+
+
+@keyframes heartbeat {
+
+    0%,100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.25);
+    }
+}
+
+
+/* =========================
+   SONG PLAYER
+========================= */
+
+.music-box {
+
+    margin: 20px auto;
+
+    padding: 15px;
+
+    background: rgba(255,255,255,0.8);
+
+    border-radius: 20px;
+
+    max-width: 400px;
+
+    box-shadow:
+    0 5px 20px
+    rgba(220,20,100,0.15);
+}
+
+
+.music-title {
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+
+.music-btn {
+
+    border: none;
+
+    padding: 10px 22px;
+
+    border-radius: 25px;
+
+    background: #e91e63;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   SORRY BOX
+========================= */
+
+.sorry-box {
+
+    background:
+    rgba(255,255,255,0.88);
+
+    border-radius: 25px;
+
+    padding: 25px;
+
+    margin: 25px 0;
+
+    box-shadow:
+    0 8px 30px
+    rgba(220,20,100,0.18);
+}
+
+
+.counter {
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+
+.small-text {
+
+    color: #9c3156;
+
+    margin-bottom: 20px;
+}
+
+
+#sorryContainer {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap: 10px;
+
+    max-height: 500px;
+
+    overflow-y: auto;
+
+    padding: 10px;
+}
+
+
+.sorry {
+
+    background: white;
+
+    border: 2px solid #ffc1d9;
+
+    border-radius: 15px;
+
+    padding: 12px 5px;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+
+    box-shadow:
+    0 3px 8px
+    rgba(220,20,100,0.08);
+}
+
+
+.sorry:hover {
+
+    transform: scale(1.05);
+
+    background: #ffe4ef;
+}
+
+
+.number {
+
+    font-weight: bold;
+
+    color: #e91e63;
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.message {
+
+    margin-top: 30px;
+
+    padding: 25px 20px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    box-shadow:
+    0 5px 20px
+    rgba(220,20,100,0.15);
+}
+
+
+/* =========================
+   FORGIVE BUTTON
+========================= */
+
+.forgive-btn {
+
+    margin-top: 25px;
+
+    padding: 16px 35px;
+
+    border: none;
+
+    border-radius: 35px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #e91e63,
+        #ff4f8b
+    );
+
+    color: white;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+    0 6px 20px
+    rgba(233,30,99,0.35);
+
+    transition: 0.3s;
+}
+
+
+.forgive-btn:hover {
+
+    transform: scale(1.1);
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.floating-heart {
+
+    position: fixed;
+
+    bottom: -40px;
+
+    font-size: 25px;
+
+    animation:
+    floatUp 6s linear forwards;
+
+    pointer-events: none;
+
+    z-index: 5;
+}
+
+
+@keyframes floatUp {
+
+    0% {
+
+        transform:
+        translateY(0)
+        rotate(0deg);
+
+        opacity: 1;
+    }
+
+    100% {
+
+        transform:
+        translateY(-110vh)
+        rotate(360deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* =========================
+   HEART EXPLOSION
+========================= */
+
+.big-heart {
+
+    position: fixed;
+
+    left: 50%;
+    top: 50%;
+
+    font-size: 40px;
+
+    pointer-events: none;
+
+    z-index: 10000;
+
+    animation:
+    heartBoom 2s ease-out
+    forwards;
+}
+
+
+@keyframes heartBoom {
+
+    0% {
+
+        transform:
+        translate(-50%,-50%)
+        scale(0.5);
+
+        opacity: 1;
+    }
+
+    100% {
+
+        transform:
+        translate(
+            calc(-50% + var(--x)),
+            calc(-50% + var(--y))
+        )
+        scale(1.5);
+
+        opacity: 0;
+    }
+}
+
+
+/* =========================
+   THANK YOU
+========================= */
+
+#thankYou {
+
+    display: none;
+
+    margin-top: 25px;
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    color: #e91e63;
+
+    animation:
+    thankYouAppear 1s ease;
+}
+
+
+@keyframes thankYouAppear {
+
+    from {
+
+        transform: scale(0.5);
+
+        opacity: 0;
+    }
+
+    to {
+
+        transform: scale(1);
+
+        opacity: 1;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width:700px) {
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .subtitle {
+        font-size: 19px;
+    }
+
+    #sorryContainer {
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .sorry {
+        font-size: 14px;
+    }
+
+    .message {
+        font-size: 19px;
+    }
+
+    .forgive-btn {
+        font-size: 18px;
+        padding: 14px 28px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     SONG
+========================= -->
+
+<audio id="song" loop>
+
+    <source
+    src="Mannichiru-Downringtone.com.mp3"
+    type="audio/mpeg">
+
+</audio>
+
+
+<!-- =========================
+     OPENING SCREEN
+========================= -->
+
+<div id="opening">
+
+    <div class="opening-box">
+
+        <div class="opening-heart">
+            🥺❤️
+        </div>
+
+        <h1>
+            Wait...
+        </h1>
+
+        <p>
+
+            I have something
+            to say to you...
+
+            <br><br>
+
+            Please open this 💗
+
+        </p>
+
+        <button
+        class="open-btn"
+        onclick="openMessage()">
+
+            Open 💗
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     MAIN PAGE
+========================= -->
+
+<div class="container">
+
+
+    <div class="heart">
+        💗
+    </div>
+
+
+    <h1>
+        I'm Really Sorry Prithika 🥺
+    </h1>
+
+
+    <div class="subtitle">
+
+        Mannichiru dii  ❤️
+
+    </div>
+
+
+    <!-- MUSIC -->
+
+    <div class="music-box">
+
+        <div class="music-title">
+
+            🎵 Mannichiru ❤️
+
+        
+
+    <!-- SORRY -->
+
+    <div class="sorry-box">
+
+
+        <div class="counter">
+
+            💕 Enaku crt ah therila dii naa yen ipdi pesitu 
+                 irukannu ana onnu yeppavum unna vittu pogamattan 💕
+
+        </div>
+
+
+        <div class="small-text">
+
+            Every Sorry comes
+            from the bottom of my heart ❤️
+
+        </div>
+
+
+        <div id="sorryContainer"></div>
+
+
+    </div>
+
+
+    <!-- MESSAGE -->
+
+    <div class="message">
+
+        💗 Sorry dii Vennamavaley !
+
+        <br>
+
+        Muttakanni is not a word is an Emotion 🥺❤️
+
+    </div>
+
+
+    <!-- FORGIVE BUTTON -->
+
+    <button
+    class="forgive-btn"
+    onclick="forgiveMe()">
+
+        Mannichittan  ❤️
+
+    </button>
+
+
+    <!-- THANK YOU -->
+
+    <div id="thankYou">
+
+        Thank You papa! 🥺❤️
+
+        <br><br>
+
+        You just made my heart
+        so happy! 💕💗
+
+    </div>
+
+
+</div>
+
+
+<script>
+
+
+/* =========================
+   OPEN MESSAGE + MUSIC
+========================= */
+
+function openMessage() {
+
+    const opening =
+    document.getElementById("opening");
+
+    const song =
+    document.getElementById("song");
+
+
+    /*
+       Music starts after
+       user clicks Open.
+    */
+
+    song.play().catch(function() {
+
+        console.log(
+            "Music needs user interaction."
+        );
+
+    });
+
+
+    opening.style.opacity = "0";
+
+
+    setTimeout(function() {
+
+        opening.style.display = "none";
+
+    },1000);
+
+}
+
+
+
+/* =========================
+   MUSIC PLAY / PAUSE
+========================= */
+
+function toggleMusic() {
+
+    const song =
+    document.getElementById("song");
+
+
+    if (song.paused) {
+
+        song.play();
+
+    } else {
+
+        song.pause();
+
+    }
+
+}
+
+
+
+/* =========================
+   CREATE 1000 SORRY
+========================= */
+
+const container =
+document.getElementById(
+    "sorryContainer"
+);
+
+
+for (
+    let i = 1;
+    i <= 1000;
+    i++
+) {
+
+    const sorry =
+    document.createElement("div");
+
+
+    sorry.className =
+    "sorry";
+
+
+    sorry.innerHTML =
+
+    `<span class="number">
+        ${i}
+    </span>
+
+    : Sorry papa 🥺💗`;
+
+
+    container.appendChild(
+        sorry
+    );
+
+}
+
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+function createHeart() {
+
+    const heart =
+    document.createElement("div");
+
+
+    heart.className =
+    "floating-heart";
+
+
+    const hearts = [
+
+        "❤️",
+        "💕",
+        "💗",
+        "💖",
+        "💘"
+
+    ];
+
+
+    heart.innerHTML =
+    hearts[
+        Math.floor(
+            Math.random()
+            * hearts.length
+        )
+    ];
+
+
+    heart.style.left =
+    Math.random() * 100 + "vw";
+
+
+    heart.style.animationDuration =
+
+    (
+        4 +
+        Math.random() * 4
+    ) + "s";
+
+
+    heart.style.fontSize =
+
+    (
+        20 +
+        Math.random() * 25
+    ) + "px";
+
+
+    document.body.appendChild(
+        heart
+    );
+
+
+    setTimeout(function() {
+
+        heart.remove();
+
+    },8000);
+
+}
+
+
+setInterval(
+    createHeart,
+    500
+);
+
+
+
+/* =========================
+   FORGIVE BUTTON
+========================= */
+
+function forgiveMe() {
+
+
+    const thankYou =
+    document.getElementById(
+        "thankYou"
+    );
+
+
+    thankYou.style.display =
+    "block";
+
+
+    /* Heart explosion */
+
+    for (
+        let i = 0;
+        i < 50;
+        i++
+    ) {
+
+
+        const heart =
+        document.createElement(
+            "div"
+        );
+
+
+        heart.className =
+        "big-heart";
+
+
+        heart.innerHTML =
+        "❤️";
+
+
+        const x =
+        Math.random() * 700
+        - 350;
+
+
+        const y =
+        Math.random() * 700
+        - 350;
+
+
+        heart.style.setProperty(
+            "--x",
+            x + "px"
+        );
+
+
+        heart.style.setProperty(
+            "--y",
+            y + "px"
+        );
+
+
+        document.body.appendChild(
+            heart
+        );
+
+
+        setTimeout(function() {
+
+            heart.remove();
+
+        },2000);
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>
